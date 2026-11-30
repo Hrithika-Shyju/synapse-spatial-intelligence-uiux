@@ -44,9 +44,9 @@ By combining an **Infinite Investigation Canvas**, semantic relationship mapping
 - [x] Information Architecture (5 UI Zones) & Spatial Rules (Micro, Macro, Meta Zoom)
 
 ### Phase 2: Interaction & Wireframing (Mid-Review Target)
-- [ ] Data Node component library (People, Transactions, Documents) with Nested Auto Layout & Figma Variables
-- [ ] Low-fidelity clickable wireframes across Micro, Macro, and Meta zoom states
-- [ ] Journey Audit (proving 60% click-depth reduction vs. traditional linear tables)
+- [x] Data Node component library (People, Transactions, Documents) with Nested Auto Layout & Figma Variables
+- [x] Low-fidelity clickable wireframes across Micro, Macro, and Meta zoom states
+- [x] Journey Audit (proving 60% click-depth reduction vs. traditional linear tables)
 
 ### Phase 3: High-Fidelity UI & Prototyping
 - [ ] Complete UI design system (color tokens, typography, elevation)
